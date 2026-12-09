@@ -1,4 +1,4 @@
-# Vinícius Custódio
+# VINICIUS CUSTODIO
 
 <p align="center">
   <strong>Marketing engineering &amp; growth</strong><br />
