@@ -39,4 +39,7 @@ I build practical acquisition systems across paid media, landing pages, analytic
 
 ---
 
-More about my work and experience: **[vfcustodio-portfolio.pages.dev](https://vfcustodio-portfolio.pages.dev/)**.
+## Links
+
+- [Portfolio website](https://vfcustodio-portfolio.pages.dev/)
+- [Online resume](https://vfcustodio-portfolio.pages.dev/resume/)
