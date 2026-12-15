@@ -1,45 +1,43 @@
-<h1 align="center">VINICIUS CUSTODIO</h1>
+<h1 align="center">vinicius custodio</h1>
 
 <p align="center">
-  <strong>Marketing engineering &amp; growth</strong><br />
-  Connecting demand, measurement, and revenue.
+  <strong>marketing engineering &amp; growth</strong><br />
+  connecting demand, measurement, revenue.
 </p>
 
 <p align="center">
-  <a href="https://vfcustodio-portfolio.pages.dev/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/vfcustodio/">LinkedIn</a> ·
-  <a href="mailto:viniciusfelipecustodio@gmail.com">Email</a>
+  <a href="https://vfcustodio-portfolio.pages.dev/">portfolio</a> ·
+  <a href="https://www.linkedin.com/in/vfcustodio/">linkedin</a> ·
+  <a href="mailto:viniciusfelipecustodio@gmail.com">email</a>
 </p>
 
-I build practical acquisition systems across paid media, landing pages, analytics, CRM, and automation. My focus is making each step of the customer journey work together—from the first click to qualified pipeline and revenue.
+i build practical acquisition systems across paid media, landing pages, analytics, crm, and automation. my focus is making each step of the customer journey work together, from the first click to qualified pipeline and revenue.
 
-## What I work on
+## what i work on
 
-- **Paid acquisition:** Google Ads, Meta Ads, demand and lead generation
-- **Tracking & analytics:** GTM, GA4, Microsoft Clarity, UTMs, click IDs, and attribution
-- **CRM & RevOps:** GoHighLevel, HubSpot, qualification, sales pipelines, and follow-up
-- **Web & conversion:** landing pages, CRO, and SEO
-- **Automation & AI:** APIs, webhooks, n8n, AI agents, and workflow automation
+- **paid acquisition:** google ads, meta ads, demand and lead generation
+- **tracking & analytics:** gtm, ga4, microsoft clarity, utms, click ids, attribution
+- **crm & revops:** gohighlevel, hubspot, qualification, sales pipelines, follow-up
+- **web & conversion:** landing pages, cro, seo
+- **automation & ai:** apis, webhooks, n8n, ai agents, workflow automation
 
-**The system:** Demand → landing pages → tracking → CRM → follow-up → revenue feedback
+**the system:** demand → landing pages → tracking → crm → follow-up → revenue feedback
 
-## Experience
+## experience
 
-- **Founder, Leads Jurídicos** · 2023–present  
-  Building acquisition, CRM, attribution, and client delivery systems for legal services.
-- **Marketing Strategist, DISRUX & Arthur Mining** · 2020–2023  
-  Demand generation, growth campaigns, digital strategy, and sales alignment in technology.
-- Earlier work in financial planning, sales development, and customer success.
+- **founder, leads jurídicos** · 2023 to present  
+  building acquisition, crm, attribution, and client delivery systems for legal services.
+- **marketing strategist, disrux & arthur mining** · 2020 to 2023  
+  demand generation, growth campaigns, digital strategy, and sales alignment in technology.
+- earlier work in financial planning, sales development, customer success.
 
-## Background
+## background
 
-- **BBA, Business Administration** · UDESC, 2017–2021
-- **Languages:** Portuguese (native), English (professional), Spanish (basic)
-- **Interests:** growth systems, marketing technology, AI-assisted operations, and conversion
+- **bba, business administration** · udesc, 2017 to 2021
+- **languages:** portuguese (native), english (professional), spanish (basic)
+- **interests:** growth systems, marketing technology, ai-assisted operations, conversion
 
----
+## links
 
-## Links
-
-- [Portfolio website](https://vfcustodio-portfolio.pages.dev/)
-- [Online resume](https://vfcustodio-portfolio.pages.dev/resume/)
+- [portfolio website](https://vfcustodio-portfolio.pages.dev/)
+- [online resume](https://vfcustodio-portfolio.pages.dev/resume/)
