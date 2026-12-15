@@ -1,4 +1,4 @@
-<h1 align="center">vinicius custodio</h1>
+<h1 align="center">VINICIUS CUSTODIO</h1>
 
 <p align="center">
   <strong>marketing engineering &amp; growth</strong><br />
